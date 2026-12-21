@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "note": "PLACEHOLDER rules, NOT reviewed. Dates are computed from the Hijri calendar (Umm al-Qura via the hijri package) and must be checked against the Diyanet calendar; use hijri_adjust_days (+/-1) if the whole year is shifted.",
+  "hijri_adjust_days": 0,
+  "diyanet_month_starts_note": "First day of each Hijri month per Diyanet (2026: yearly table on namazvakitleri.diyanet.gov.tr; 2027: Diyanet dini gunler dates). Used before the Umm al-Qura calendar, which differs by a day in some months. Extend every year.",
+  "diyanet_month_starts": {"1447-07": "2025-12-21", "1447-08": "2026-01-20", "1447-09": "2026-02-19", "1447-10": "2026-03-20", "1447-11": "2026-04-18", "1447-12": "2026-05-18", "1448-01": "2026-06-16", "1448-02": "2026-07-15", "1448-03": "2026-08-14", "1448-04": "2026-09-12", "1448-05": "2026-10-12", "1448-06": "2026-11-10", "1448-07": "2026-12-10", "1448-08": "2027-01-09", "1448-09": "2027-02-08", "1448-10": "2027-03-09", "1448-12": "2027-05-07", "1449-01": "2027-06-06", "1449-03": "2027-08-03"},
+  "items": [
+    {"id": "regaib", "name_tr": "Regaib Kandili", "kind": "kandil", "rule": "regaib", "reviewed": true},
+    {"id": "mirac", "name_tr": "Miraç Kandili", "kind": "kandil", "hijri_month": 7, "hijri_day": 27, "eve": true, "reviewed": true},
+    {"id": "berat", "name_tr": "Berat Kandili", "kind": "kandil", "hijri_month": 8, "hijri_day": 15, "eve": true, "reviewed": true},
+    {"id": "ramazan", "name_tr": "Ramazan'ın ilk günü", "kind": "gun", "hijri_month": 9, "hijri_day": 1, "reviewed": true},
+    {"id": "kadir", "name_tr": "Kadir Gecesi", "kind": "kandil", "hijri_month": 9, "hijri_day": 27, "eve": true, "reviewed": true},
+    {"id": "arefe_ramazan", "name_tr": "Ramazan Bayramı Arefesi", "kind": "gun", "hijri_month": 10, "hijri_day": 1, "eve": true, "reviewed": true},
+    {"id": "ramazan_bayrami", "name_tr": "Ramazan Bayramı", "kind": "bayram", "hijri_month": 10, "hijri_day": 1, "length": 3, "reviewed": true},
+    {"id": "arefe_kurban", "name_tr": "Kurban Bayramı Arefesi", "kind": "gun", "hijri_month": 12, "hijri_day": 9, "reviewed": true},
+    {"id": "kurban_bayrami", "name_tr": "Kurban Bayramı", "kind": "bayram", "hijri_month": 12, "hijri_day": 10, "length": 4, "reviewed": true},
+    {"id": "hicri_yilbasi", "name_tr": "Hicri Yılbaşı", "kind": "gun", "hijri_month": 1, "hijri_day": 1, "reviewed": true},
+    {"id": "asure", "name_tr": "Aşure Günü", "kind": "gun", "hijri_month": 1, "hijri_day": 10, "reviewed": true},
+    {"id": "mevlid", "name_tr": "Mevlid Kandili", "kind": "kandil", "hijri_month": 3, "hijri_day": 12, "eve": true, "reviewed": true}
+  ]
+}
