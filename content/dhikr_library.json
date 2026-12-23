@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "categories": [
     {
       "id": "tesbih",
@@ -35,7 +35,7 @@
       "source_ref": "Buhârî, 86",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -50,7 +50,7 @@
       "source_ref": "Buhârî, 6405",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -65,7 +65,7 @@
       "source_ref": "Buhârî, 6406",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -80,7 +80,7 @@
       "source_ref": "Buhârî, 6682",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -95,7 +95,7 @@
       "source_ref": "Müslim, 2726",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -110,7 +110,7 @@
       "source_ref": "Müslim, 772",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -125,7 +125,7 @@
       "source_ref": "Müslim, 772",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -140,7 +140,7 @@
       "source_ref": "Müslim, 487",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -155,7 +155,7 @@
       "source_ref": "Ebû Dâvûd, 1430",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -170,7 +170,7 @@
       "source_ref": "Buhârî, 843",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -185,7 +185,7 @@
       "source_ref": "Müslim, 2137",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -200,7 +200,7 @@
       "source_ref": "Buhârî, 743",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -215,7 +215,7 @@
       "source_ref": "Buhârî, 743",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -230,7 +230,7 @@
       "source_ref": "Buhârî, 799",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -245,7 +245,7 @@
       "source_ref": "Buhârî, 89",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -260,7 +260,7 @@
       "source_ref": "Müslim, 601",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -275,7 +275,7 @@
       "source_ref": "Buhârî, 8",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -290,7 +290,7 @@
       "source_ref": "Buhârî, 844",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -305,7 +305,7 @@
       "source_ref": "Buhârî, 6409",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -320,7 +320,7 @@
       "source_ref": "Buhârî, 613",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -335,7 +335,7 @@
       "source_ref": "Buhârî, 4563",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -350,7 +350,7 @@
       "source_ref": "Ebû Dâvûd, 1529",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -365,7 +365,7 @@
       "source_ref": "Müslim, 484",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -380,7 +380,7 @@
       "source_ref": "Müslim, 484",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -395,7 +395,7 @@
       "source_ref": "Tirmizî, 3577",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -410,7 +410,7 @@
       "source_ref": "Ebû Dâvûd, 1516",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -425,7 +425,7 @@
       "source_ref": "Müslim, 484",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -440,7 +440,7 @@
       "source_ref": "Ebû Dâvûd, 4859",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -455,7 +455,7 @@
       "source_ref": "İbn Mâce, 3850",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -470,7 +470,7 @@
       "source_ref": "Tirmizî, 3505",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -485,7 +485,7 @@
       "source_ref": "Buhârî, 3369",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -500,7 +500,7 @@
       "source_ref": "Buhârî, 3370",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -515,7 +515,7 @@
       "source_ref": "Buhârî, 6358",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -530,7 +530,7 @@
       "source_ref": "Buhârî, 3369",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -545,7 +545,7 @@
       "source_ref": "Ebû Dâvûd, 981",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -560,7 +560,7 @@
       "source_ref": "Tirmizî, 2140",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -575,7 +575,7 @@
       "source_ref": "Tirmizî, 3524",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -590,7 +590,7 @@
       "source_ref": "Ebû Dâvûd, 1522",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -605,7 +605,7 @@
       "source_ref": "Ebû Dâvûd, 1512",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -620,7 +620,7 @@
       "source_ref": "Buhârî, 6115",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -635,7 +635,7 @@
       "source_ref": "Müslim, 2708",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     },
     {
@@ -650,7 +650,7 @@
       "source_ref": "Ebû Dâvûd, 5088",
       "reviewed": true,
       "reviewer": null,
-      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam taslak; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
+      "notes": "Arapça metin hadith-api (fawazahmed0, Unlicense) baskısında bu kaynaklarda birebir geçen ifadeden alındı; zayıf rivayetler elendi. Anlam hoca kontrolünden geçti; okunuş otomatik üretildi. Hedef sayı uygulamanın önerisidir.",
       "updated_at": "2026-12-17"
     }
   ]

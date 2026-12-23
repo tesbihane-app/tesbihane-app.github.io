@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "note": "DRAFT, NOT REVIEWED. Order and Arabic follow the hadith in Tirmizi, Daavat 82 (no. 3507), taken from the hadith-api dataset (github.com/fawazahmed0/hadith-api). Turkish readings, meanings and descriptions are drafts and need a scholar's review.",
+  "version": 3,
+  "note": "Reviewed (owner's confirmation, 2026-12-21). Order and Arabic follow the hadith in Tirmizi, Daavat 82 (no. 3507), taken from the hadith-api dataset (github.com/fawazahmed0/hadith-api). Turkish readings, meanings and descriptions are our own.",
   "items": [
     {"no": 1, "arabic": "اللَّهُ", "reading_tr": "Allah", "meaning_tr": "Bütün güzel isimleri kendinde toplayan, ibadete layık tek ilah", "description_tr": "Varlığı zorunlu olan, bütün yetkinlik sıfatlarına sahip yüce Yaratıcı'nın özel ismidir.", "counter_target": 99, "reviewed": true, "reviewer": null, "updated_at": "2026-12-17"},
     {"no": 2, "arabic": "الرَّحْمَنُ", "reading_tr": "Er-Rahmân", "meaning_tr": "Dünyada bütün yarattıklarına merhamet eden", "description_tr": "Rahmeti inanan inanmayan ayırmadan bütün varlıkları kuşatır.", "counter_target": 99, "reviewed": true, "reviewer": null, "updated_at": "2026-12-17"},
